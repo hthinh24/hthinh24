@@ -2,6 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=)](https://www.linkedin.com/in/hung-thinh-duong-08b8932b4)
 [![GitHub](https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=181717&logo=GitHub&logoColor=FFFFFF&label=)](https://github.com/hthinh24)
+[![Portfolio](https://img.shields.io/static/v1?style=for-the-badge&message=Portfolio&color=276749&logo=vercel&logoColor=FFFFFF&label=)](https://hungthinh24.vercel.app)
 
 Backend Engineer based in Ho Chi Minh City, Vietnam.
 Passionate about distributed systems, data pipeline design, and building things that scale.
