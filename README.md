@@ -5,6 +5,8 @@
 
 **Software Engineer focused on backend development and system design.**
 
+Interested in distributed systems, data-intensive applications, and building reliable software from concept to deployment.
+
 Final-year Software Engineering student based in Ho Chi Minh City, Vietnam. Currently open to internship opportunities.
 
 ---
