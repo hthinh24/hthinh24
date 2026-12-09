@@ -34,14 +34,14 @@ Final-year Software Engineering student based in Ho Chi Minh City, Vietnam. Curr
 <br> Led a five-member team in building and delivering a CEFR-aligned learning platform. Designed and implemented Topic Learning and the AI Companion, including contextual tool calling, semantic memory retrieval with Qdrant, and streaming responses within a feature-oriented modular monolith.
 <br> `Java` `Spring Boot` `MongoDB` `Qdrant` `Gemini`
 
-**[MarketPulse](https://github.com/hthinh24/MarketPulse)** ΓÇö Real-time crypto market data aggregator
-<br> Dual-pipeline event-driven architecture: Kafka for candle aggregation, Redis Pub/Sub for low-latency order book delivery. Full observability via OpenTelemetry ΓåÆ Prometheus ΓåÆ Grafana.
+**[MarketPulse](https://github.com/hthinh24/MarketPulse)** — Real-time crypto market data aggregator
+<br> Dual-pipeline event-driven architecture: Kafka for candle aggregation, Redis Pub/Sub for low-latency order book delivery. Full observability via OpenTelemetry → Prometheus → Grafana.
 <br> `Go` `Kafka` `Redis` `TimescaleDB` `OpenTelemetry`
 
-**[Velet](https://github.com/hthinh24/Velet)** ΓÇö A Digital Wallet & Payment Gateway backend
+**[Velet](https://github.com/hthinh24/Velet)** — A Digital Wallet & Payment Gateway backend
 <br> Architected toward a Financial Super App model. Payment Service runs a saga-coordinated Reserve-Confirm/Cancel flow with double-entry ledger and Transactional Outbox for consistency under concurrency. Built with Spring Boot, PostgreSQL, Redis and RabbitMQ.
 <br> `Java` `Spring Boot` `Redis` `RabbitMQ` `PostgreSQL` `OpenTelemetry` `k6`
 
-**[Vibe](https://github.com/Vibe-Shared-real-time-experiences)** ΓÇö High-performance real-time chat platform
+**[Vibe](https://github.com/Vibe-Shared-real-time-experiences)** — High-performance real-time chat platform
 <br> Full-stack app with a production-ready Java/Spring Boot backend: WebSocket messaging, JWT auth, and event-driven architecture. Frontend demo deployed on Vercel.
 <br> `Java` `Spring Boot` `Redis`  `Redis Streams` `WebSocket` `React` `TypeScript`
